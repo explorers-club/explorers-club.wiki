@@ -46,6 +46,6 @@ Constains selectors for pulling and transform data from state stores.
 
 Constant files should generally not import from other files.
 
-# _____.types.ts
+## _____.types.ts
 
-Typically exports zod schemas andn TS types.
+Typically exports zod schemas and TS types.
