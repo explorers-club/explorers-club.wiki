@@ -1,4 +1,8 @@
-# Atomic Principles
+# Atomic Components
+
+![image](https://user-images.githubusercontent.com/718391/219144059-6dd01d41-db22-4cfe-9736-98c18c0f6184.png)d
+
+Follow Atomic Design per https://bradfrost.com/blog/post/atomic-web-design/
 
 ## Atoms
 
